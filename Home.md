@@ -2,27 +2,27 @@
 
 ## Aiheet
 
-### Looginen tietokanta ja transaktiot
+### 1. Looginen tietokanta ja transaktiot
 - Peruskäsitteistö
 
-### Fyysinen tietokanta
+### 2. Fyysinen tietokanta
 - Sivut, jaksot, monikot, jne
 - Levy/ram yhteistoiminta
 - Tietokannan tila
 - Eheyden takaavat menetelmät
 
-### Loki
+### 3. Loki
 - Miksi pidetään lokia
 - Kirjaamiskäytännöt (syntaksi)
 - Lokiin kirjattavat asiat (semantiikka) 
 - Lokikirjauksen ajoitus / puskurinhallinta
 
-### Häiriöistä toipuminen
+### 4. Häiriöistä toipuminen
 - Transaktioiden peruutukset
 - Ongelmien tunnistaminen
 - Elvytys, ARIES
 
-### Transaktioiden samanaikaisuuden hallinta
+### 5. Transaktioiden samanaikaisuuden hallinta
 - Termit
 - Ongelma: Eristyvyysanomaliat
 - Ratkaisu: Eristyvyyden tasot ja niiden implementointi
@@ -30,16 +30,16 @@
 - Eristyvyys ja peruuntuvuus
 - Konfliktisarjallistuvuus
 
-### Lukot
+### 6. Lukot
 - Minkä ongelman ratkaisee
 - Lukkojen tyypit (r,w), laajuus, kesto, (fys/log)
 - Varaus ja vapautus käytännöt
 
-### Lukkiumat
+### 7. Lukkiumat
 - Skenariot
 - Havaitseminen, purkaminen, estäminen -> menetelmät
 
-### Muita transaktioiden hallintamenetelmiä
+### 8. Muita transaktioiden hallintamenetelmiä
 - U-lock (update lock)
 - Lukkiuman estäminen
 - Heikommat eristyvyysasteet
