@@ -1,9 +1,16 @@
-# Transaktioden hallinta
+# Database transactions
 
-## Aiheet
+## 3 high level topics
+
+### 1. Basics a _transaction_ and _database structure_
+### 2. Dealing with _failures_/crashes/etc
+### 3. Allowing _concurrency_
+
+***
+
 
 ### 1. Looginen tietokanta ja transaktiot
-- Peruskäsitteistö
+  - Peruskäsitteistö
 
 ### 2. Fyysinen tietokanta
 - Sivut, jaksot, monikot, jne
