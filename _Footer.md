@@ -1,1 +1,1 @@
-&copy; Juha-Pekka Moilanen 2016 - based on book: [Transaction processing](http://www.springer.com/us/book/9783319122915) 2014, Sippu, Soisalon-Soininen
+MIT licence Juha-Pekka Moilanen 2016 - based on book: [Transaction processing](http://www.springer.com/us/book/9783319122915) 2014, Sippu, Soisalon-Soininen
